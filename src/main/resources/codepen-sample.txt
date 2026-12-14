@@ -3,7 +3,7 @@
 
 function fetchApi() {
   // Define the URL of the dummy backend API
-  const url = 'http://localhost:8585/workintech/courses';
+  const url = 'http://localhost:9000/workintech/courses';
 
   // Use the Fetch API to make the request
   fetch(url, {
